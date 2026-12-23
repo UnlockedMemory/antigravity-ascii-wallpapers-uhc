@@ -1,31 +1,8 @@
 # UHC ASCII Wallpapers for Antigravity
 
-> **UHC Edition** — кастомная сборка от **UHC** на базе открытого проекта [erlttt0/antigravity-ascii-wallpapers](https://github.com/erlttt0/antigravity-ascii-wallpapers) (MIT License) с **12 новыми детализированными космическими сценами**, обновлённым брендингом UHC и полными туториалами на русском и английском языках.
-
 Live, animated backgrounds for the [Antigravity](https://antigravity.google) desktop app, drawn entirely in text characters. 122 themes (including your own image or video upload), a searchable sidebar picker, a conversation dial, and nothing leaves your machine.
 
-> Unofficial community mod. Not affiliated with or endorsed by Google. It patches your local copy of the app (with a verified backup), so use it at your own risk.
-
----
-
-## Новые космические сцены UHC (12 шт.)
-
-Все сцены находятся в разделе **Space & Sci-Fi** и поддерживают режимы глифов (**ASCII / Braille / Blocks / Katakana**), плотность сетки и реакцию на работу агентов:
-
-| Тема | Команда | Описание |
-|---|---|---|
-| **Milky Way** | `/theme milkyway` | Диагональный Млечный Путь с золотистым ядром, пылевыми рукавами Великого Провала, H-II туманностями и метеорами |
-| **Relativistic Quasar** | `/theme quasar` | Квазар с чёрной дырой, фотонным кольцом, доплеровским аккреционным диском и двумя спиральными джетами |
-| **Crab Pulsar** | `/theme pulsar` | Вращающийся пульсар с двумя лучами-маяками, силовыми линиями магнитного диполя и остатком сверхновой |
-| **Pillars of Creation** | `/theme pillars` | «Столпы Творения» (туманность Орла) с фотоионизированной каймой и молодыми звёздами |
-| **Binary Black Holes** | `/theme binarybh` | Двойная чёрная дыра с плазменным мостом и спиральными гравитационными волнами |
-| **Supernova Shockwave** | `/theme supernova` | Взрыв сверхновой с двойной ударной волной, волокнами Рэлея–Тейлора и разлетающимися искрами |
-| **Dyson Sphere** | `/theme dyson` | Сфера Дайсона с 3D-кольцами, гексагональными мегапанелями и объёмными лучами звезды |
-| **Interstellar Wormhole** | `/theme wormhole` | Сферическая кротовая нора с двойным кольцом Эйнштейна и рефракцией чужой галактики внутри |
-| **Colliding Galaxies** | `/theme colliding` | Столкновение двух спиральных галактик с приливными хвостами и вспышками звездообразования |
-| **Great Comet** | `/theme comet` | Комета с бирюзовым ионным и золотистым пылевым хвостами на фоне метеорного потока Персеид |
-| **Ringed Exoplanet** | `/theme exoplanet` | Восход звезды над гигантской экзопланетой с ледяными кольцами и тенью планеты |
-| **Asteroid Belt 3D** | `/theme asteroids` | Пояс из 22 вращающихся объёмных астероидов в 3 слоях параллакса |
+> Unofficial community mod by **UHC**. Not affiliated with or endorsed by Google. It patches your local copy of the app (with a verified backup), so use it at your own risk.
 
 ---
 
@@ -115,11 +92,6 @@ curl -fsSL https://raw.githubusercontent.com/UnlockedMemory/antigravity-ascii-wa
 - **Automatic mod updates**: checks [`version.json`](version.json) on startup and every 6 hours, syntax-verifies new releases in the background, and shows an **Update & Restart** banner inside **Themes** (or applies cleanly when you quit Antigravity). Turn it off under **Settings → Auto-update**.
 - **Stays out of the way**: the background sits behind your text and the composer stays fully interactive. Rendering pauses while the window is hidden, runs at a steady 30 fps while you are using Antigravity, slows to 10 fps while it is in the background, and never lets a heavy scene take more than about a third of one CPU core. Reduced-motion settings are respected.
 - **Private**: your themes, prompts, and conversations never leave your machine. The conversation dial reads titles from Antigravity's own sidebar or its local `~/.gemini/antigravity` folder, and the equalizers only listen to your PC's audio output while an equalizer theme is active, on your machine. The quota meter only asks Antigravity's own local server (`127.0.0.1`), and the only external request is checking `raw.githubusercontent.com` for mod updates when **Settings → Auto-update** is enabled. Your preferences are saved locally in `%APPDATA%\Antigravity\ascii-wallpapers-preferences.json` on Windows, `~/Library/Application Support/Antigravity/ascii-wallpapers-preferences.json` on macOS, or `~/.config/Antigravity/ascii-wallpapers-preferences.json` on Linux.
-
-| | | |
-|---|---|---|
-| ![Aurora](assets/aurora.jpg) | ![Ember Dunes](assets/dunes.jpg) | ![Koi Pond](assets/koi.jpg) |
-| ![Sakura](assets/sakura.jpg) | ![Night Rain](assets/rain.jpg) | ![Retro Sunset](assets/retro.jpg) |
 
 ## Requirements
 
